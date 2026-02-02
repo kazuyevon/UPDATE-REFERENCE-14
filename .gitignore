@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Données (spécifique au projet)
+*.csv
+config.data
+
+# Environnement virtuel
+venv/
+.env
